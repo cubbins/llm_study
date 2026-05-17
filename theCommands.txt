@@ -2504,3 +2504,18 @@ step,time_s,V_probe0,V_probe1,V_probe2
 nvcc -O3 -arch=sm_120 -o lim_cuda lim_cuda.cu
 
 nvcc -O3 -std=c++17 -arch=sm_120 -o lim_grid_cuda lim_grid_cuda.cu
+
+====================
+git init && git add . && git -c user.name='cubbins' -c user.email='cubbins@users.noreply.github.com' commit -m "Initial commit"
+
+gh repo create cubbins/llm_study --public --source=. --remote=origin --push
+
+sudo apt update && sudo apt install -y gh
+gh auth login
+gh repo create cubbins/llm_study --public --source=. --remote=origin --push
+
+git remote add origin git@github.com:cubbins/llm_study.git
+
+sudo apt update && sudo apt install -y gh
+
+
